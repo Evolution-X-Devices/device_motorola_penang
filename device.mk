@@ -97,6 +97,13 @@ $(foreach DEVICE_SKU, $(NFC_DEVICE_SKUS), \
 # Power
 $(call soong_config_set,qtipower,tap_to_wake_node,/sys/class/touchscreen/primary/gesture)
 
+# Properties
+PRODUCT_PACKAGES += \
+    hardware.sku.XT2335-3.prop \
+    hardware.sku.XT2335-4.prop \
+    hardware.sku.XT2335-5.prop \
+    hardware.sku.XT2335-6.prop
+
 # Sensors
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf
