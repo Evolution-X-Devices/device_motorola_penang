@@ -23,6 +23,6 @@ PRODUCT_MODEL := moto g53 5G
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="fogo_g-user 15 V1UFNS35H.193-20-16 0bacf-cc885 release-keys MV-304" \
-    BuildFingerprint=motorola/fogo_g/fogo:15/V1UFNS35H.193-20-16/0bacf-cc885:user/release-keys \
-    DeviceProduct=fogo_g
+    BuildDesc="penang_g-user 14 U1TPS34.29-83-7-3-10-1-8 1dc64-beac7 release-keys MUR1-0.100" \
+    BuildFingerprint=motorola/penang_g/penang:14/U1TPS34.29-83-7-3-10-1-8/1dc64-beac7:user/release-keys \
+    DeviceProduct=penang_g
