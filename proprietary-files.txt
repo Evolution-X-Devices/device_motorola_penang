@@ -325,13 +325,17 @@ vendor/etc/thermal-engine-penang.conf
 vendor/etc/thermal-engine.conf
 
 # Touchscreen firmware
-vendor/firmware/NT36xxx_MP_Setting_Criteria_6058.csv
-vendor/firmware/djn_novatek_ts_fw.bin
-vendor/firmware/djn_novatek_ts_mp.bin
 vendor/firmware/focaltech-csot-ft8057-05-0000-penang.bin:vendor/firmware/focaltech_ts_fw_csot.bin
 
+# Touchscreen firmware - from pnangn_g U1TPNS34.26-78-3-25
+vendor/firmware/NT36xxx_MP_Setting_Criteria_605A.csv|ad2a91a6fbb7c92c8b0195a658ecdf0547454781
+vendor/firmware/djn_novatek_ts_fw.bin|bb1e7ac9fa420d91e4d4888a5ddf012cc7bcc198
+vendor/firmware/djn_novatek_ts_mp.bin|0bce65d329780d411a0e37f567d70829ab7ad2fd
+
 # Touchscreen firmware (recovery)
-vendor/firmware/NT36xxx_MP_Setting_Criteria_6058.csv:recovery/root/vendor/firmware/NT36xxx_MP_Setting_Criteria_6058.csv
-vendor/firmware/djn_novatek_ts_fw.bin:recovery/root/vendor/firmware/djn_novatek_ts_fw.bin
-vendor/firmware/djn_novatek_ts_mp.bin:recovery/root/vendor/firmware/djn_novatek_ts_mp.bin
 vendor/firmware/focaltech-csot-ft8057-05-0000-penang.bin:recovery/root/vendor/firmware/focaltech_ts_fw_csot.bin
+
+# Touchscreen firmware (recovery) - from pnangn_g U1TPNS34.26-78-3-25
+vendor/firmware/NT36xxx_MP_Setting_Criteria_605A.csv:recovery/root/vendor/firmware/NT36xxx_MP_Setting_Criteria_605A.csv|ad2a91a6fbb7c92c8b0195a658ecdf0547454781
+vendor/firmware/djn_novatek_ts_fw.bin:recovery/root/vendor/firmware/djn_novatek_ts_fw.bin|bb1e7ac9fa420d91e4d4888a5ddf012cc7bcc198
+vendor/firmware/djn_novatek_ts_mp.bin:recovery/root/vendor/firmware/djn_novatek_ts_mp.bin|0bce65d329780d411a0e37f567d70829ab7ad2fd
